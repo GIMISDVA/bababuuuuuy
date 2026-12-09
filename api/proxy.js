@@ -2,7 +2,7 @@ export const config = { runtime: 'edge' };
 
 export default async function handler(req) {
   const url = new URL(req.url);
-  url.hostname = 'ap' + 'i.tele' + 'gram.org';
+  url.hostname = 'api.telegram.org';
   url.port = '';
   url.protocol = 'https:';
 
