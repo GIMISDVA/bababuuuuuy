@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://telegram.org"
+      "destination": "api.telegram.org"
     }
   ]
 }
